@@ -1,12 +1,12 @@
-Copy of the Work OS state, version 11. WORK-STATE.md is a copy of the State, written by the Work OS hook; never edit it. Change the State in Work OS (https://work.delpat.in/projects/terrah).
+Copy of the Work OS state, version 12. WORK-STATE.md is a copy of the State, written by the Work OS hook; never edit it. Change the State in Work OS (https://work.delpat.in/projects/terrah).
 
 # Work state: Terrah
 
 ## Now
-- Backup package for Terrah (website + Arizona data), scoped in note 12a6eece96; waits on Om's yes on price and date
+- Backup package for Terrah (website + Arizona data), no charge, scoped in note 12a6eece96; waits on Om sending the reply
 
 ## Next
-1. Backup package for Terrah: website (covered by retainer) + Arizona data ($250 proposed, about 10 hours), delivery 2 Dec suggested. Scope in note 12a6eece96 — waits on Om: yes on price and date
+1. Backup package for Terrah: website + Arizona data, no charge (covered by the two monthly fees), delivery 2 Dec suggested. Scope in note 12a6eece96 — waits on Om: yes on price and date
 2. Send the revised DataCore build plan (#76) — waits on Om reviewing the 11 Nov draft in Downloads
 3. Sit down and plan real value for Terrah (#242) — waits on a session with Om
 4. December monthly update (#243) — waits on 1 Dec, after the backup package goes out
@@ -22,4 +22,4 @@ Copy of the Work OS state, version 11. WORK-STATE.md is a copy of the State, wri
 
 ## Parked
 - 1 lines in Work OS: list_parked, or the project page.
-<!-- work-os-copy sha1:4e719851705fb542d83fb50515a601ba9603b831 -->
+<!-- work-os-copy sha1:13c430503dd8c2a1bd8601c8714380594494423b -->
