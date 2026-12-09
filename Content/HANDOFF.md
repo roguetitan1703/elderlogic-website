@@ -122,7 +122,7 @@ history confirms it.
 | | |
 |---|---|
 | Domain | GoDaddy, registered to her. Nameservers `ns43/ns44.domaincontrol.com`. Nothing routes through Wix any more. |
-| Hosting | Vercel, her account, Pro. Apex canonical, `www` 308s to it. |
+| Hosting | Vercel, her account, on the free Hobby plan (checked 11 Nov 2026; Hobby is for non-commercial use, so Pro is the right plan). Apex canonical, `www` 308s to it. |
 | Airtable | Her base. Table **Form Responses** (`tbl83C13v56DtAiGl`): Name, Organisation, Email, Message, Received, Source, plus Status kept for triage. |
 | Calendar | Her Google appointment schedule, on the elderlogic.app profile, so the dialog carries her name. |
 | Analytics | GA4 `G-S6W8DEK3L7`. |
@@ -205,23 +205,22 @@ the copy alone, not to revisit it.
 
 ---
 
-## Outstanding
+## Outstanding (updated 9 December 2026)
+
+Done since launch: GA custom dimensions (`Deepest section`, `CTA location`),
+data retention at 14 months, Search Console Domain property with the sitemap,
+Bing Webmaster Tools, `contact_click` tracking on the email address and phone
+number, company names in structured data, a descriptive FAQ heading, and a
+Lighthouse re-measure (PageSpeed Insights, 11 Nov: mobile 97, desktop 100, with
+100 for accessibility, best practices and SEO on both).
 
 1. **Android pass.** Ten minutes, nobody has done it. iOS is done.
-2. **GA custom dimensions.** `deepest_section` and `cta_location` are being
-   sent but stay invisible in reports until declared in Admin, Custom
-   definitions. GA only populates a dimension from the moment it is created, so
-   this is a day-one job. See RUNBOOK 4b.
-3. **GA key events.** Mark `demo_request` and `enquiry_sent` once they have
-   fired; they do not appear in the list before that, which looks exactly like
-   broken tracking.
-4. **GA data retention.** Defaults to 2 months. Change to 14. Nothing recovers
-   what the default discards.
-5. **Demo video.** Does not exist, and no slot is designed for one. The
-   proposal made launching without it her call and she took it; adding it later
+2. **GA key events.** Mark `demo_request`, `enquiry_sent` and `contact_click`
+   once each shows under Admin, Events, Recent events.
+3. **Vercel plan.** The project is on Hobby; Pro is the plan for a business
+   site.
+4. **Demo video.** Does not exist, and no slot is designed for one; adding it
    is design work, not a drop-in.
-6. **Lighthouse re-measure.** The last public number, mobile 72 and desktop 99,
-   predates the performance pass.
 
 Parked deliberately, with reasons, in `parked.md`: rate limiting on
 `/api/contact`, an email alert on dead lettered enquiries, Google's own

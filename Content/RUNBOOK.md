@@ -178,10 +178,11 @@ Measured on this build, production, throttled by Lighthouse:
 | Desktop | 99 | 100 | 96 | 100 |
 | Mobile | 87 | 100 | 96 | 100 |
 
-Two things about those numbers. SEO reads 69 on any preview host, because the
-site deliberately serves `noindex` until `NEXT_PUBLIC_SITE_URL` is set; it is
-100 with the variable set. Best practices loses points locally for two 404s on
-Vercel's analytics scripts, which only exist when deployed.
+SEO reads 69 on any preview host, because the site deliberately serves
+`noindex` until `NEXT_PUBLIC_SITE_URL` is set; it is 100 with the variable set.
+
+The live site, measured by PageSpeed Insights on 11 Nov 2026: mobile 97,
+desktop 100, and 100 for accessibility, best practices and SEO on both.
 
 ---
 
@@ -321,7 +322,7 @@ In the base, **Automations, Create automation**:
 
 | | |
 |---|---|
-| Trigger | *When record created*, table **Enquiries** |
+| Trigger | *When record created*, table **Form Responses** |
 | Action | *Send email* |
 | To | `hello@elderlogic.app` |
 | Subject | `Website enquiry: ` + the record's **Name** |
@@ -483,7 +484,7 @@ propagate, so start it first and do Analytics while it settles.
 5. Verify. If it fails, it has not propagated; wait and press it again rather
    than adding a second record.
 6. Sitemaps, add `sitemap.xml`, submit. The full URL is
-   `https://elderlogic.app/sitemap.xml` and it lists three pages.
+   `https://elderlogic.app/sitemap.xml` and it lists four pages: home, about, FAQ and privacy.
 7. URL inspection on `https://elderlogic.app/`, then Request indexing. That
    queues the home page rather than waiting for a crawl.
 
@@ -572,28 +573,20 @@ understood for twenty five years.
 
 ---
 
-## 6. Not done
+## 6. Status (updated 9 December 2026)
 
-Tracked so nothing is lost between sessions; see HANDOFF.md for detail.
-
-- **Enquiry handling.** Done, pending credentials. The route, the validation,
-  the honeypot and the confirmation are built; the Airtable base and token are
-  not created yet, so the form currently reports that it could not send.
-- **Booking.** Done. It points at the client's own Google Calendar schedule on
-  the elderlogic.app profile.
-- **Rate limiting.** Nothing throttles `/api/contact`. See `parked.md` for why,
-  and for the two ways to add it.
-- **Analytics.** Google Analytics is wired and inert until
-  `NEXT_PUBLIC_GA_ID` is set. Demo requests and form submissions are sent; see
-  section 4b. Video plays are contracted and there is no video on the site.
-- **Migration.** Done. All six URLs from the Wix sitemap redirect, 301, and the
-  domain is pointed at this deployment. Verified live: see section 5.
-- **Real hardware.** Done, on an iPhone, and it earned its place: it found four
-  things the headless sweep did not. The tab strip above "what your team gets"
-  chained its scroll to the page, which reads as the header sliding sideways.
-  Selecting the second tab left the third off screen. An FAQ question turned
-  green on tap and stayed green, because :hover sticks on a touch screen until
-  something else is tapped. And the record screenshot, being lazy on a dark
-  section, left an empty navy rectangle for anyone scrolling at normal speed.
-  None of those reproduce in Chromium or WebKit headless at the same viewport.
-  Android has still not been checked.
+- **Enquiries.** Live. The form writes to the Airtable table Form Responses and
+  Airtable emails hello@elderlogic.app.
+- **Booking.** Live, on the Google appointment schedule of the elderlogic.app
+  profile.
+- **Analytics.** Live: GA4 with `demo_request`, `enquiry_sent` and
+  `contact_click`, custom dimensions declared, retention 14 months. Key events
+  still to mark once they show under Recent events. Search Console and Bing
+  Webmaster Tools are set up.
+- **Migration.** Done. All six Wix URLs redirect, 301.
+- **Rate limiting.** Nothing throttles `/api/contact`. See `parked.md`.
+- **Real hardware.** iPhone done (it found four things headless testing did
+  not: a tab strip chaining its scroll to the page, a third tab staying off
+  screen, an FAQ question sticking green after a tap, and a lazy screenshot
+  leaving an empty rectangle on a dark section). Android not checked yet.
+- **Hosting plan.** Vercel Hobby today; Pro is the plan for a business site.

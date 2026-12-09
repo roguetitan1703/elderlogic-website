@@ -2,7 +2,7 @@
 
 Everything you own, where it lives, and the few things worth knowing.
 
-2 October 2026
+2 October 2026, updated 9 December 2026
 
 ---
 
@@ -24,7 +24,7 @@ Everything is in your name. Nothing depends on us continuing to be involved.
 | | |
 |---|---|
 | **Your domain** | elderlogic.app, at GoDaddy. Registered to you, exactly as before. We never moved it. |
-| **Your website hosting** | A Vercel account in your name. This is the $20 a month. |
+| **Your website hosting** | A Vercel account in your name, on Vercel's free plan today. A business site belongs on its paid Pro plan, about $20 a month. |
 | **Your form responses** | An Airtable account in your name. |
 | **Your booking calendar** | Your own Google appointment schedule. |
 | **Your visitor statistics** | A Google Analytics account in your name. |
@@ -76,14 +76,16 @@ only the old website, cancel it with no hesitation.
 
 ---
 
-## Two small things still to come
+## Your visitor statistics
 
-**A short video of the product.** The site is designed and built without one,
-and it works. If you decide you want one later, tell us and we will make a
-place for it.
+Google Analytics is set up and counting. It shows who visits, where they come
+from, which pages they read, and when somebody opens Book a demo, sends the
+form, or taps your email address or phone number. It keeps 14 months of
+history. Search Console, also in your Google account, shows how the site
+appears in Google search.
 
-**Your visitor statistics need a few minutes of setup.** We will do it. Until
-then the site is collecting correctly, so nothing is being lost.
+**A short video of the product** is not on the site. If you want one later,
+tell us and we will make a place for it.
 
 ---
 
@@ -92,4 +94,5 @@ then the site is collecting correctly, so nothing is being lost.
 Tell Om. A screenshot is usually enough, and from your phone is ideal: more
 than one thing we fixed last week only showed up on a real phone.
 
-The first month after launch covers corrections, adjustments and copy changes.
+Changes, corrections and copy updates are covered by your monthly website
+support.
